@@ -1,0 +1,3 @@
+Read the `design_spec.md` in this directory. Build the complete `index.html` from it — follow every specification exactly (type scale, palette, layout, spacing, responsive breakpoints, CSS snippets, class names, signature moment animation, photo assignments).
+
+Output index.html to this directory.

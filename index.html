@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMD Handyman | Honest Handyman Services in San Jose, CA</title>
+<meta name="description" content="AMD Handyman is a locally owned handyman company in San Jose, CA. Honest, hands-on repairs, painting, fencing, plumbing, electrical, and yard work. Call (669) 309-2987.">
+<meta name="theme-color" content="#F2ECDB">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="AMD Handyman | Honest Handyman Services in San Jose, CA">
+<meta property="og:description" content="Locally owned. Honest, hands-on handyman work in San Jose — repairs, painting, fencing, plumbing, electrical, and yard work.">
+<meta property="og:image" content="https://amdhandyman.vercel.app/nd-photo-cover.jpg">
+<meta property="og:url" content="https://amdhandyman.vercel.app/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AMD Handyman | Honest Handyman Services in San Jose, CA">
+<meta name="twitter:description" content="Locally owned handyman company in San Jose, CA. Honest work, hands-on experience.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%231C1B17'/%3E%3Crect x='14' y='44' width='72' height='12' rx='6' fill='%23F2ECDB'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%233E8F5C'/%3E%3C/svg%3E">
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+  :root {
+    --paper: #F2ECDB;
+    --paper-dim: #E7DEC5;
+    --card: #FBF8EF;
+    --ink: #1C1B17;
+    --ink-soft: #55503F;
+    --level-green: #3E8F5C;
+    --level-green-dark: #2E6E45;
+    --rust: #B5502E;
+    --rust-dark: #8E3C21;
+    --max: 1120px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Public Sans', sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+    padding-bottom: 56px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 { margin: 0; font-family: 'Big Shoulders Display', sans-serif; }
+
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+
+  .wrap {
+    max-width: var(--max);
+    margin-inline: auto;
+    padding-inline: 24px;
+  }
+  @media (min-width: 600px) {
+    .wrap { padding-inline: 32px; }
+  }
+  @media (min-width: 900px) {
+    .wrap { padding-inline: 0; }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  @media (min-width: 900px) {
+    .eyebrow { font-size: 0.8125rem; }
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    line-height: 0.98;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  @media (min-width: 900px) {
+    h1 { font-size: 4.25rem; }
+  }
+
+  h2 {
+    font-size: 1.875rem;
+    line-height: 1.02;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  @media (min-width: 900px) {
+    h2 { font-size: 2.75rem; }
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    line-height: 1.1;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+  @media (min-width: 900px) {
+    h3 { font-size: 1.5rem; }
+  }
+
+  .lede {
+    font-family: 'Public Sans', sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    font-weight: 400;
+    color: var(--ink-soft);
+  }
+  @media (min-width: 900px) {
+    .lede { font-size: 1.25rem; }
+  }
+
+  p { font-size: 1rem; line-height: 1.65; }
+  @media (min-width: 900px) {
+    p { font-size: 1.0625rem; }
+  }
+
+  .caption { font-family: 'Public Sans', sans-serif; font-size: 0.875rem; line-height: 1.5; font-weight: 500; }
+  .muted { font-family: 'Public Sans', sans-serif; font-size: 0.8125rem; line-height: 1.5; font-weight: 400; color: var(--ink-soft); }
+
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 12px 20px;
+    z-index: 1000;
+    font-family: 'Space Mono', monospace;
+    text-decoration: none;
+  }
+  .skip-link:focus { left: 12px; top: 12px; }
+
+  /* ---------- Signature moment: level divider ---------- */
+  .level-divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-block: 0;
+  }
+  .level-divider::before,
+  .level-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--ink-soft);
+    opacity: 0.25;
+  }
+  .level-vial {
+    width: 88px;
+    height: 22px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1px solid var(--ink-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+  }
+  @media (min-width: 900px) {
+    .level-vial { width: 120px; height: 28px; }
+  }
+  .level-tick {
+    position: absolute;
+    top: 50%;
+    width: 1px;
+    height: 10px;
+    background: var(--ink-soft);
+    opacity: 0.4;
+    transform: translateY(-50%);
+  }
+  .level-tick.left { left: calc(50% - 20px); }
+  .level-tick.right { left: calc(50% + 20px); }
+  .level-bubble {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--level-green);
+    animation: settle 600ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  }
+  @media (min-width: 900px) {
+    .level-bubble { width: 16px; height: 16px; }
+  }
+  @keyframes settle {
+    from { transform: translateX(-6px); }
+    to   { transform: translateX(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .level-bubble { animation: none; }
+  }
+
+  /* ---------- Header ---------- */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    background: var(--paper);
+    border-bottom: 1px solid rgba(85, 80, 63, 0.1);
+  }
+  .site-header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    background: var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .brand-mark svg { width: 19px; height: 19px; }
+  .brand-name {
+    font-family: 'Big Shoulders Display', sans-serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    text-transform: uppercase;
+  }
+
+  .nav {
+    display: none;
+    align-items: center;
+    gap: 28px;
+    font-family: 'Public Sans', sans-serif;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+  .nav a { text-decoration: none; border-bottom: 2px solid transparent; padding-bottom: 3px; }
+  .nav a:hover, .nav a:focus-visible { border-bottom-color: var(--level-green); }
+  .btn-call-header {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--rust);
+    color: var(--paper);
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .btn-call-header:hover, .btn-call-header:focus-visible { background: var(--rust-dark); }
+
+  .nav-toggle { position: relative; }
+  .nav-toggle summary {
+    list-style: none;
+    cursor: pointer;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border: 1px solid var(--ink);
+    border-radius: 6px;
+    padding: 9px 14px;
+  }
+  .nav-toggle summary::-webkit-details-marker,
+  .nav-toggle summary::marker { display: none; content: ""; }
+  .nav-toggle[open] summary { background: var(--ink); color: var(--paper); }
+  .nav-toggle .nav-panel {
+    position: absolute;
+    top: calc(100% + 1px);
+    right: 0;
+    left: auto;
+    min-width: 220px;
+    background: var(--paper);
+    border: 1px solid rgba(85, 80, 63, 0.2);
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    box-shadow: 0 16px 32px -16px rgba(28, 27, 23, 0.3);
+  }
+  .nav-panel a {
+    text-decoration: none;
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    padding: 10px 10px;
+    border-radius: 6px;
+  }
+  .nav-panel a:hover, .nav-panel a:focus-visible { background: var(--paper-dim); }
+  .nav-panel a.panel-call { color: var(--rust); font-family: 'Space Mono', monospace; font-weight: 700; }
+
+  @media (min-width: 800px) {
+    .nav { display: flex; }
+    .btn-call-header { display: inline-flex; }
+    .nav-toggle { display: none; }
+  }
+  @media (max-width: 799px) {
+    .btn-call-header { display: none; }
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    background: var(--rust);
+    color: var(--paper);
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  @media (min-width: 900px) { .btn-primary { font-size: 0.9375rem; } }
+  .btn-primary:hover, .btn-primary:focus-visible { background: var(--rust-dark); }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    background: transparent;
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  @media (min-width: 900px) { .btn-secondary { font-size: 0.9375rem; } }
+  .btn-secondary:hover, .btn-secondary:focus-visible { background: var(--ink); color: var(--paper); }
+
+  /* ---------- Section shell ---------- */
+  section, .section {
+    padding-block: 56px;
+  }
+  @media (min-width: 900px) {
+    section, .section { padding-block: 96px; }
+  }
+  .section-eyebrow { margin-bottom: 14px; }
+  .section-head { margin-bottom: 40px; }
+  .section-head p.lede { margin-top: 12px; max-width: 60ch; }
+
+  /* ---------- Hero ---------- */
+  .hero { background: var(--paper); }
+  .hero-grid {
+    display: grid;
+    gap: 40px;
+  }
+  @media (min-width: 900px) {
+    .hero-grid { grid-template-columns: 55fr 45fr; align-items: center; gap: 56px; }
+  }
+  .hero-eyebrow { margin-bottom: 18px; }
+  .hero h1 { margin-bottom: 20px; }
+  .hero-copy .lede { max-width: 52ch; }
+  .hero-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 30px;
+  }
+  .hero-photo {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(85, 80, 63, 0.2);
+    background: var(--card);
+  }
+  .hero-photo img {
+    width: 100%;
+    aspect-ratio: 1024 / 683;
+    object-fit: cover;
+  }
+  .hero-photo-caption {
+    padding: 14px 18px;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.8125rem;
+    color: var(--ink-soft);
+    border-top: 1px solid rgba(85, 80, 63, 0.15);
+  }
+
+  /* ---------- Value strip ---------- */
+  .value-strip { background: var(--paper-dim); }
+  .value-strip .wrap {
+    display: grid;
+    gap: 24px;
+  }
+  @media (min-width: 700px) {
+    .value-strip .wrap { grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  }
+  .value-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 0;
+  }
+  @media (min-width: 700px) {
+    .value-item { padding-left: 32px; border-left: 1px solid rgba(85, 80, 63, 0.2); }
+    .value-item:first-child { padding-left: 0; border-left: none; }
+  }
+  .value-check {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--level-green);
+    color: var(--paper);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+  .value-item span.label {
+    font-family: 'Big Shoulders Display', sans-serif;
+    font-weight: 600;
+    font-size: 1.0625rem;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Punch list ---------- */
+  .punch-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1px;
+    background: rgba(85, 80, 63, 0.2);
+    border: 1px solid rgba(85, 80, 63, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  @media (min-width: 640px) {
+    .punch-list { grid-template-columns: 1fr 1fr; }
+  }
+  .punch-item {
+    background: var(--card);
+    padding: 24px;
+    display: flex;
+    gap: 16px;
+  }
+  @media (min-width: 900px) {
+    .punch-item { padding: 32px; }
+  }
+  .punch-checkbox {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--ink);
+    border-radius: 4px;
+    margin-top: 4px;
+  }
+  .punch-title { margin-bottom: 6px; }
+  .punch-desc { color: var(--ink-soft); margin: 0; }
+
+  /* ---------- Work gallery ---------- */
+  .gallery-section { background: var(--paper-dim); }
+  .gallery {
+    display: grid;
+    gap: 24px;
+    margin-top: 40px;
+  }
+  @media (min-width: 900px) {
+    .gallery { grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  }
+  .gallery-card {
+    background: var(--card);
+    border: 1px solid rgba(85, 80, 63, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .gallery-photo-frame {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+  .gallery-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .gallery-caption {
+    padding: 16px 20px 20px;
+  }
+  .gallery-caption .tag {
+    display: block;
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--level-green-dark);
+    margin-bottom: 6px;
+  }
+  .gallery-caption p { margin: 0; color: var(--ink-soft); font-size: 0.875rem; }
+
+  /* ---------- About / reading panel ---------- */
+  .about-inverted { background: var(--ink); color: var(--paper); }
+  .about-inverted .level-divider::before,
+  .about-inverted .level-divider::after { background: var(--paper); opacity: 0.2; }
+  .about-inverted .level-vial { background: rgba(242, 236, 219, 0.06); border-color: rgba(242, 236, 219, 0.4); }
+  .about-inverted .level-tick { background: rgba(242, 236, 219, 0.5); }
+  .about-grid {
+    display: grid;
+    gap: 40px;
+  }
+  @media (min-width: 900px) {
+    .about-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+  }
+  .about-copy .eyebrow { color: var(--level-green); }
+  .about-copy h2 { margin-top: 14px; margin-bottom: 20px; }
+  .about-copy p { color: rgba(242, 236, 219, 0.82); margin: 0 0 16px; }
+  .about-copy p:last-child { margin-bottom: 0; }
+
+  .reading-panel {
+    border: 1px solid rgba(242, 236, 219, 0.25);
+    border-radius: 8px;
+    padding: 24px;
+  }
+  @media (min-width: 900px) { .reading-panel { padding: 32px; } }
+  .reading-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px dashed rgba(242, 236, 219, 0.2);
+  }
+  .reading-row:first-child { padding-top: 0; }
+  .reading-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .reading-label {
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(242, 236, 219, 0.6);
+  }
+  .reading-value {
+    font-family: 'Space Mono', monospace;
+    font-weight: 400;
+    font-size: 1rem;
+    color: var(--level-green);
+    text-align: right;
+  }
+  @media (min-width: 900px) { .reading-value { font-size: 1.125rem; } }
+
+  /* ---------- Service area ---------- */
+  .service-area { background: var(--paper); }
+  .service-area .section-head { margin-bottom: 24px; }
+  .area-tags {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .area-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.8125rem;
+    border: 1px solid var(--ink-soft);
+    border-radius: 999px;
+    padding: 8px 16px;
+    background: var(--card);
+  }
+
+  /* ---------- Contact ---------- */
+  .contact-section { background: var(--paper-dim); }
+  .contact-card {
+    max-width: 640px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid rgba(85, 80, 63, 0.2);
+    border-radius: 10px;
+    padding: 24px;
+    text-align: center;
+  }
+  @media (min-width: 900px) { .contact-card { padding: 32px; } }
+  .contact-card .eyebrow { justify-content: center; margin-bottom: 14px; }
+  .contact-card h2 { margin-bottom: 14px; }
+  .contact-card > p { color: var(--ink-soft); max-width: 48ch; margin: 0 auto; }
+  .contact-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 28px;
+  }
+  .contact-plain {
+    margin-top: 24px;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.9375rem;
+    color: var(--ink-soft);
+  }
+  .contact-plain a { text-decoration: underline; }
+
+  /* ---------- Footer ---------- */
+  .site-footer {
+    background: var(--ink);
+    color: rgba(242, 236, 219, 0.7);
+    text-align: center;
+    padding-block: 40px;
+  }
+  .site-footer p {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.8125rem;
+    margin: 4px 0;
+  }
+
+  /* ---------- Sticky call bar ---------- */
+  .call-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 200;
+    height: 56px;
+    background: var(--rust);
+    border-top: 1px solid var(--level-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .call-bar a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--paper);
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    letter-spacing: 0.02em;
+  }
+  @media (min-width: 900px) { .call-bar a { font-size: 1.125rem; } }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="#main" class="brand" aria-label="AMD Handyman home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="17" width="32" height="6" rx="3" fill="#F2ECDB"/>
+          <circle cx="20" cy="20" r="3.2" fill="#3E8F5C"/>
+        </svg>
+      </span>
+      <span class="brand-name">AMD Handyman</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="btn-call-header" href="tel:+16693092987" aria-label="Call AMD Handyman at (669) 309-2987">
+      Call Now
+    </a>
+
+    <details class="nav-toggle">
+      <summary aria-label="Open menu">Menu</summary>
+      <nav class="nav-panel" aria-label="Mobile">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="panel-call" href="tel:+16693092987">Call (669) 309-2987</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">San Jose, CA &middot; Locally Owned</p>
+        <h1>Honest handyman work, on the level.</h1>
+        <p class="lede">
+          General repairs, painting, fencing, plumbing, electrical, and yard work around San Jose &mdash;
+          done by the person who answers the phone. No upsell, no runaround.
+        </p>
+        <div class="hero-cta-row">
+          <a class="btn-primary" href="tel:+16693092987" aria-label="Call AMD Handyman at (669) 309-2987">Call (669) 309-2987</a>
+          <a class="btn-secondary" href="mailto:amdhandyman@gmail.com" aria-label="Email AMD Handyman">Email Us</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="nd-photo-cover.jpg" alt="Finished bathroom remodel with white subway tile, pedestal sink, and restored clawfoot tub" width="1024" height="683">
+        <figcaption class="hero-photo-caption">Bathroom Remodel &mdash; Finished</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- VALUE STRIP -->
+  <div class="value-strip">
+    <div class="wrap">
+      <div class="value-item">
+        <span class="value-check" aria-hidden="true">&#10003;</span>
+        <span class="label">Locally Owned</span>
+      </div>
+      <div class="value-item">
+        <span class="value-check" aria-hidden="true">&#10003;</span>
+        <span class="label">Honest, Straight Answers</span>
+      </div>
+      <div class="value-item">
+        <span class="value-check" aria-hidden="true">&#10003;</span>
+        <span class="label">Years of Hands-On Experience</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="level-divider" aria-hidden="true">
+      <span class="level-vial">
+        <span class="level-tick left"></span>
+        <span class="level-bubble"></span>
+        <span class="level-tick right"></span>
+      </span>
+    </div>
+  </div>
+
+  <!-- SERVICES: THE PUNCH LIST -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow section-eyebrow">What Needs Fixing</p>
+        <h2>The Punch List</h2>
+      </div>
+      <ul class="punch-list">
+        <li class="punch-item">
+          <span class="punch-checkbox" aria-hidden="true"></span>
+          <span>
+            <h3 class="punch-title">General Repairs</h3>
+            <p class="punch-desc">Drywall, doors, trim, and the small fixes that keep getting put off.</p>
+          </span>
+        </li>
+        <li class="punch-item">
+          <span class="punch-checkbox" aria-hidden="true"></span>
+          <span>
+            <h3 class="punch-title">Painting (Interior &amp; Exterior)</h3>
+            <p class="punch-desc">Proper prep and clean lines, inside and out.</p>
+          </span>
+        </li>
+        <li class="punch-item">
+          <span class="punch-checkbox" aria-hidden="true"></span>
+          <span>
+            <h3 class="punch-title">Fencing</h3>
+            <p class="punch-desc">Repairs and installs that stay plumb and square.</p>
+          </span>
+        </li>
+        <li class="punch-item">
+          <span class="punch-checkbox" aria-hidden="true"></span>
+          <span>
+            <h3 class="punch-title">Plumbing</h3>
+            <p class="punch-desc">Leaks and fixture repairs, handled without the guesswork.</p>
+          </span>
+        </li>
+        <li class="punch-item">
+          <span class="punch-checkbox" aria-hidden="true"></span>
+          <span>
+            <h3 class="punch-title">Electrical</h3>
+            <p class="punch-desc">Fixtures, switches, and outlets, done safely and correctly.</p>
+          </span>
+        </li>
+        <li class="punch-item">
+          <span class="punch-checkbox" aria-hidden="true"></span>
+          <span>
+            <h3 class="punch-title">Yard Work</h3>
+            <p class="punch-desc">Upkeep and cleanup to keep the outside matching the inside.</p>
+          </span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="level-divider" aria-hidden="true">
+      <span class="level-vial">
+        <span class="level-tick left"></span>
+        <span class="level-bubble"></span>
+        <span class="level-tick right"></span>
+      </span>
+    </div>
+  </div>
+
+  <!-- WORK GALLERY: PROOF, NOT PROMISES -->
+  <section id="work" class="gallery-section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow section-eyebrow">Proof, Not Promises</p>
+        <h2>Recent Work</h2>
+        <p class="lede">Real, unstaged photos from actual job sites &mdash; not stock images.</p>
+      </div>
+      <div class="gallery">
+        <figure class="gallery-card">
+          <div class="gallery-photo-frame">
+            <img class="gallery-photo" src="nd-photo-gallery-1.jpg" alt="Finished interior room with French doors to the yard and new plank flooring" width="1024" height="768">
+          </div>
+          <figcaption class="gallery-caption">
+            <span class="tag">Room Addition &mdash; Flooring &amp; Paint</span>
+            <p>[placeholder] New flooring, fresh paint, French doors to the yard.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-photo-frame">
+            <img class="gallery-photo" src="nd-photo-gallery-3.jpg" alt="Same finished room addition from a second angle, showing French doors and new flooring" width="1024" height="768">
+          </div>
+          <figcaption class="gallery-caption">
+            <span class="tag">Room Addition &mdash; Second Angle</span>
+            <p>[placeholder] Same job, walked through &mdash; not a single staged frame.</p>
+          </figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-photo-frame">
+            <img class="gallery-photo" src="nd-photo-gallery-2.jpg" alt="Garage interior with exposed rafters in an in-progress, unfinished state" width="768" height="1024">
+          </div>
+          <figcaption class="gallery-caption">
+            <span class="tag">Garage &mdash; Before/In Progress</span>
+            <p>[placeholder] The honest, unpolished state before the work is done.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="level-divider" aria-hidden="true">
+      <span class="level-vial">
+        <span class="level-tick left"></span>
+        <span class="level-bubble"></span>
+        <span class="level-tick right"></span>
+      </span>
+    </div>
+  </div>
+
+  <!-- ABOUT / READING PANEL -->
+  <section id="about" class="about-inverted">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <p class="eyebrow">Why "On The Level"</p>
+        <h2>Honesty, measured, not claimed.</h2>
+        <p>A level doesn't flatter a wall or a fence post &mdash; the bubble is either centered or it isn't. That's the standard the work gets held to here.</p>
+        <p>AMD Handyman is locally owned and operated, with years of hands-on experience doing the work directly &mdash; [placeholder: confirm whether any work is subcontracted out].</p>
+        <p>No inflated estimates, no vanishing after the deposit. If something needs more time or a different approach, that's what gets said.</p>
+      </div>
+      <div class="reading-panel" aria-label="Our standards">
+        <div class="reading-row">
+          <span class="reading-label">Estimates</span>
+          <span class="reading-value">Straight, in writing</span>
+        </div>
+        <div class="reading-row">
+          <span class="reading-label">Communication</span>
+          <span class="reading-value">Direct, no runaround</span>
+        </div>
+        <div class="reading-row">
+          <span class="reading-label">Pricing</span>
+          <span class="reading-value">[placeholder]</span>
+        </div>
+        <div class="reading-row">
+          <span class="reading-label">The Work</span>
+          <span class="reading-value">On the level</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="level-divider" aria-hidden="true">
+      <span class="level-vial">
+        <span class="level-tick left"></span>
+        <span class="level-bubble"></span>
+        <span class="level-tick right"></span>
+      </span>
+    </div>
+  </div>
+
+  <!-- SERVICE AREA -->
+  <section id="service-area" class="service-area">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow section-eyebrow">Where We Work</p>
+        <h2>Service Area</h2>
+      </div>
+      <ul class="area-tags">
+        <li class="area-tag">San Jose</li>
+        <li class="area-tag">[placeholder]</li>
+        <li class="area-tag">[placeholder]</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="level-divider" aria-hidden="true">
+      <span class="level-vial">
+        <span class="level-tick left"></span>
+        <span class="level-bubble"></span>
+        <span class="level-tick right"></span>
+      </span>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="wrap">
+      <div class="contact-card">
+        <p class="eyebrow">Get In Touch</p>
+        <h2>Let's Get It Level</h2>
+        <p>Call or email for a straight answer about the job &mdash; no obligation, no pressure.</p>
+        <div class="contact-cta-row">
+          <a class="btn-primary" href="tel:+16693092987" aria-label="Call AMD Handyman at (669) 309-2987">Call (669) 309-2987</a>
+          <a class="btn-secondary" href="mailto:amdhandyman@gmail.com" aria-label="Email AMD Handyman">Email Us</a>
+        </div>
+        <p class="contact-plain">
+          <a href="tel:+16693092987">(669) 309-2987</a> &middot; <a href="mailto:amdhandyman@gmail.com">amdhandyman@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>AMD HANDYMAN</p>
+    <p>SAN JOSE, CA &amp; SURROUNDING AREAS [PLACEHOLDER]</p>
+    <p>&copy; 2026</p>
+  </div>
+</footer>
+
+<div class="call-bar">
+  <a href="tel:+16693092987" aria-label="Call AMD Handyman now at (669) 309-2987">
+    Call Now &mdash; (669) 309-2987
+  </a>
+</div>
+
+</body>
+</html>
